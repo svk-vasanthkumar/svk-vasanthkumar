@@ -48,7 +48,7 @@
 │                                                                  │
 │   Name      :  Vasanthkumar S                                    │
 │   Handle    :  SVK                                               │
-│   Role      :  B.Tech IT Student — Adhiyamaan College of Eng.   │
+│   Role      :  Security Researcher & Tech Creator   │
 │   Focus     :  Cybersecurity  ·  AI Systems  ·  Full-Stack      │
 │   Mindset   :  Build it. Secure it. Ship it.                     │
 │   Currently :  Internships at Vodafone VOIS + FICE Education     │
