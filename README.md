@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner.svg">
-  <img src="assets/banner.svg" alt="Vasanthkumar S — Software Engineer · Cybersecurity · AI" width="100%"/>
+  <img src="assets/banner.svg" alt="Vasanthkumar S — Software Engineer · Cybersecurity · AI " width="100%"/>
 </picture>
 
 <div align="center"> 
